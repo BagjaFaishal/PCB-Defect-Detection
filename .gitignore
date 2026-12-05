@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+models/*.pt
+outputs/
+
+# Local files
+*.zip
+.env
+.env.*
+.streamlit/secrets.toml
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Dataset and training outputs
+datasets/
+runs/
+outputs/
+*.cache
